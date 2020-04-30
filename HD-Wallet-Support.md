@@ -11,7 +11,7 @@ Which means more backups!
 
 On the other hand, some wallets re-use the same wallet address for all transactions to avoid losses, which can happen from the loss of a backup. This is not a very healthy practice and can compromise your financial privacy.
 
-And that’s why HD wallets were developed under the BIP 32 (aka Bitcoin Improvement Proposal 32).
+And that’s why HD wallets were developed under [the BIP 32 (aka Bitcoin Improvement Proposal 32)](https://en.bitcoin.it/wiki/Bitcoin_Improvement_Proposals).
 
 ### What are HD Wallets?
 
@@ -27,7 +27,7 @@ Since all the address are derived from a single master seed, you only need to wo
 
 ### What happens inside an HD wallet?
 
-HD wallets generate a hierarchical tree-like structure of keys which start from the seed master key based on BIP 32. When you restore an HD wallet using the seed key, the wallet goes ahead and drives all the private keys of the tree using BIP 32.
+HD wallets generate a hierarchical tree-like structure of keys which start from the seed master key based on [BIP 32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki). When you restore an HD wallet using the seed key, the wallet goes ahead and drives all the private keys of the tree using BIP 32.
 
 And as soon as the scanning of keys is completed on the network, your funds are recovered!
 
@@ -47,9 +47,9 @@ Confuse new users, as your receiving address changes every time.
 
 ## 2. How to use an HD wallet - Backup/Recover
 
-**In Blockidcoin wallet HD support is disabled by default. In order to enable it, wallet must be launched with **`-usehd=1` command line parameter.
+**In Blockidcoin wallet HD support is disabled by default. In order to enable it, wallet must be launched with `-usehd=1` command line parameter.
 
-Alternatively, `usehd=1` line can be included in the configuration file(blockidcoin.conf).
+Alternatively, `usehd=1` line can be included in the configuration file (**blockidcoin.conf**).
 
 In that case you'll need to save the conf file and restart the wallet.
 
